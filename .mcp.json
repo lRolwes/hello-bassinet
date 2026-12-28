@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hellobassinet": {
+      "type": "http",
+      "url": "https://hellobassinet.ukonlabs.com/mcp"
+    }
+  }
+}
