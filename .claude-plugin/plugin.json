@@ -1,11 +1,27 @@
 {
   "name": "ukon-hello-bassinet",
   "displayName": "Hello Bassinet",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Get ready for a baby from Claude: a checklist timed to the due date, gear and budget, appointments and questions, baby names, a birth plan, courses on birth, breastfeeding and baby sleep, and sourced information for each week and the first year.",
   "author": {
     "name": "Ukon Labs"
   },
+  "keywords": [
+    "pregnancy",
+    "baby",
+    "due date",
+    "baby checklist",
+    "baby gear",
+    "baby budget",
+    "baby names",
+    "birth plan",
+    "prenatal appointments",
+    "baby shower",
+    "breastfeeding",
+    "baby sleep",
+    "newborn",
+    "parenting"
+  ],
   "icon": "./icon.png",
   "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://hellobassinet.ukonlabs.com",
